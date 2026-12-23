@@ -4,8 +4,8 @@
 
 ## 技术栈
 
-- **前端**：Vue 3、Nuxt、Next.js、TypeScript、Three.js、微信小程序
 - **后端与部署**：NestJS、MySQL、Docker、GitHub Actions
+- **前端**：Vue 3、Nuxt、Next.js、TypeScript、Three.js、微信小程序
 - **关注方向**：AI 应用落地、支付接入、IoT 设备与小程序联动
 
 ## 做过的项目类型
